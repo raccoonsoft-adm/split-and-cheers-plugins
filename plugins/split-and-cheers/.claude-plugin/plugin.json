@@ -1,0 +1,19 @@
+{
+  "name": "split-and-cheers",
+  "version": "1.0.0",
+  "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
+  "author": {
+    "name": "ELIS SOFT DOO",
+    "email": "split@bazaro.me",
+    "url": "https://split.bazaro.me/"
+  },
+  "homepage": "https://split.bazaro.me/",
+  "repository": "https://github.com/raccoonsoft-adm/split-and-cheers-plugins",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "expenses",
+    "trips",
+    "groups",
+    "splitting"
+  ]
+}

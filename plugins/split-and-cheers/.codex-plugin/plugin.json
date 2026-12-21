@@ -1,0 +1,45 @@
+{
+  "name": "split-and-cheers",
+  "version": "1.0.0",
+  "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
+  "author": {
+    "name": "ELIS SOFT DOO",
+    "email": "split@bazaro.me",
+    "url": "https://split.bazaro.me/"
+  },
+  "homepage": "https://split.bazaro.me/",
+  "repository": "https://github.com/raccoonsoft-adm/split-and-cheers-plugins",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "expenses",
+    "trips",
+    "groups",
+    "splitting"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Split & Cheers",
+    "shortDescription": "Split expenses with friends",
+    "longDescription": "Find the groups you connected in Split & Cheers, check who is in a group, and add an expense from a sentence. Choose who paid and who shares it. Review the draft in Split & Cheers before saving unless you explicitly enabled quick entry for that connection. This plugin records expenses only and cannot move money.",
+    "developerName": "ELIS SOFT DOO",
+    "category": "Productivity",
+    "capabilities": [
+      "List connected groups",
+      "Find participants",
+      "Add expenses"
+    ],
+    "websiteURL": "https://split.bazaro.me/",
+    "supportURL": "https://split.bazaro.me/support",
+    "privacyPolicyURL": "https://split.bazaro.me/privacy",
+    "termsOfServiceURL": "https://split.bazaro.me/terms",
+    "defaultPrompt": [
+      "Which of my groups are connected to Split & Cheers?",
+      "Who is in my Alps group?",
+      "Add a €42 dinner I paid for in Alps, split equally with everyone."
+    ],
+    "brandColor": "#146653",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

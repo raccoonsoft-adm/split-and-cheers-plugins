@@ -1,0 +1,20 @@
+{
+  "name": "split-and-cheers",
+  "interface": {
+    "displayName": "Split & Cheers"
+  },
+  "plugins": [
+    {
+      "name": "split-and-cheers",
+      "source": {
+        "source": "local",
+        "path": "./plugins/split-and-cheers"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

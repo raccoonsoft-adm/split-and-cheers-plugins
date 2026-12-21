@@ -1,0 +1,18 @@
+{
+  "name": "split-and-cheers",
+  "owner": {
+    "name": "ELIS SOFT DOO",
+    "email": "split@bazaro.me"
+  },
+  "metadata": {
+    "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers."
+  },
+  "plugins": [
+    {
+      "name": "split-and-cheers",
+      "source": "./plugins/split-and-cheers",
+      "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "split-and-cheers": {
+      "type": "http",
+      "url": "https://split.bazaro.me/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://split.bazaro.me/oauth/authorize",
+            "tokenUrl": "https://split.bazaro.me/oauth/token",
+            "registrationUrl": "https://split.bazaro.me/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
