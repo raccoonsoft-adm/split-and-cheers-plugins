@@ -1,6 +1,6 @@
 {
   "name": "split-and-cheers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
   "author": {
     "name": "ELIS SOFT DOO",
@@ -39,7 +39,7 @@
       "Add a €42 dinner I paid for in Alps, split equally with everyone."
     ],
     "brandColor": "#146653",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png"
   }
 }

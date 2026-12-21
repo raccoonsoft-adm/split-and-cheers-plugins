@@ -1,6 +1,6 @@
 {
   "name": "split-and-cheers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
   "author": {
     "name": "ELIS SOFT DOO",
@@ -15,5 +15,6 @@
     "trips",
     "groups",
     "splitting"
-  ]
+  ],
+  "privacyPolicyUrl": "https://split.bazaro.me/privacy"
 }
