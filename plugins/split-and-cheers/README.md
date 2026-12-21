@@ -1,41 +1,13 @@
 # Split & Cheers
 
-Use Claude Code or Codex to find a trip, check who is in the group and log an expense in [Split & Cheers](https://split.bazaro.me/). This is the publisher's marketplace maintained by ELIS SOFT DOO. It contains one plugin, one skill and a remote MCP connection. There are no install scripts, local servers or API keys to copy.
+Keep track of shared expenses with your travel group, housemates or friends. Ask Claude which groups you have connected, check who is taking part, or describe a purchase in your own words.
 
-## Claude Code
+## First expense
 
-Run in a terminal with Claude Code installed.
+Sign in through the Split & Cheers consent screen. Check the return address and share only the groups you choose. If you connected your Alps trip, try “I paid €42 for lunch in Alps. Divide it equally among everyone.”
 
-```sh
-claude plugin marketplace add raccoonsoft-adm/split-and-cheers-plugins
-claude plugin install split-and-cheers@split-and-cheers
-```
+Review the group, amount, currency, payer and shares before approving a draft. Pending drafts do not change balances. Eligible expenses can be saved immediately if you explicitly enabled quick entry.
 
-## Codex
+## Privacy
 
-Run in a terminal with Codex installed.
-
-```sh
-codex plugin marketplace add raccoonsoft-adm/split-and-cheers-plugins
-codex plugin add split-and-cheers@split-and-cheers
-```
-
-## Connect your groups
-
-Open a new session. Choose the Split & Cheers connection in your client's MCP settings and sign in at **https://split.bazaro.me**. Check the return address before approving. Select only the groups you want to share. Decline an unexpected request, especially a local connection you did not start.
-
-For a client that supports remote HTTP MCP with OAuth, the server URL is `https://split.bazaro.me/mcp`. Use the client's own authorization flow. Never paste a sign-in code, token, approval link or secret into a terminal or chat.
-
-Try these requests after connecting a group named Alps.
-
-- “Which Split & Cheers groups did I connect?”
-- “Who is in Alps?”
-- “Add a €42 lunch I paid for in Alps and split it equally among everyone.”
-
-## Access and safety
-
-The assistant can see the connected groups and their participant names. It can propose an expense. Check the group, amount, payer and shares in Split & Cheers and approve the draft yourself. A pending draft is not a saved expense. If you explicitly enable quick entry for a supported connection, eligible expenses can be saved immediately. No tool moves money or reads receipt images.
-
-Revoke the connection in your Split & Cheers profile to stop future access. Uninstalling the plugin alone may leave a grant active. Data already sent to your AI provider is subject to that provider's policies.
-
-[Privacy](https://split.bazaro.me/privacy) · [Terms](https://split.bazaro.me/terms) · [Help and security reports](https://split.bazaro.me/support)
+Claude can read names in the groups you authorize. It cannot see receipt images or transfer money. Keep personal sign-in codes private. You can revoke access from your Split & Cheers profile at any time.

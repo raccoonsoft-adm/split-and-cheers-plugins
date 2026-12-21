@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "split-and-cheers": {
+      "type": "http",
+      "url": "https://split.bazaro.me/mcp"
+    }
+  }
+}
