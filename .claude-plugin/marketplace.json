@@ -5,13 +5,13 @@
     "email": "split@bazaro.me"
   },
   "metadata": {
-    "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers."
+    "description": "Find groups, check personal balances with permission and log expenses in Split & Cheers."
   },
   "plugins": [
     {
       "name": "split-and-cheers",
       "source": "./plugins/split-and-cheers",
-      "description": "Find connected groups, check who is included and record a shared expense in Split & Cheers.",
+      "description": "Find groups, check personal balances with permission and log expenses in Split & Cheers.",
       "category": "productivity"
     }
   ]
